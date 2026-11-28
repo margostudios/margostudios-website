@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Pricing"
+title: "FamGo Pricing"
 subtitle: "Start free. Upgrade when it makes sense."
 permalink: /pricing/
 hero: true
