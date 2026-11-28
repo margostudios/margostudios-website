@@ -8,9 +8,16 @@ hero: true
 
 Hi, I'm the person behind Margo Studios.
 
-I'm a software engineer and a mom of four. One of my kids has Down syndrome, so I'm also a parent and caregiver who spends a lot of time with therapists, teachers, schedules, and lists.
+I'm a software engineer and a mom of four. I also have ADHD, and I've always struggled with executive functioning. I forget the little things, and the little things can turn into really big things when they involve other people, prescriptions, or getting back to professionals.
 
-I'm on a mission to create things that help my family and families like ours. Margo Studios started because I kept carrying everything in my head and wanted tools that actually helped. If something makes our days easier, I want it to make yours easier too. Every app I make has to pass the same test: does it make a real day feel a little lighter?
+Now I'm my son's full time caregiver. He has Down syndrome, and he has more people in his life than an NFL team. I've needed more tools in my toolbox to support our life and keep the important things from falling through the cracks.
+
+Margo Studios was born from the desire to use my skills as a software engineer to build solutions for myself and others, and to reduce the mental load of whatever is getting in the way. I keep asking two questions:
+
+- What can be taken out of our heads and kept somewhere else for when we need it, without the anxiety and stress of missing something?
+- Where can the right tools help prevent the breakdowns, for us and for the people we love?
+
+I'm on a mission to create things that help my family and families like ours.
 
 ## What I build
 
