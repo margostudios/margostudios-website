@@ -6,7 +6,7 @@ permalink: /about/
 hero: true
 ---
 
-Hi, I'm the person behind Margo Studios.
+Hi, I'm Sara, the person behind Margo Studios.
 
 I'm a software engineer and a mom of four. I also have ADHD, and I've always struggled with executive functioning. I forget the little things, and the little things can turn into really big things when they involve other people, prescriptions, or getting back to professionals.
 
