@@ -5,3 +5,5 @@ main:
     url: /famgotravel/
   - title: "1, 2, Go"
     url: /1st-then/
+  - title: "About"
+    url: /about/
