@@ -5,6 +5,7 @@ subtitle: "Visual routines that help kids see what comes next. Simple, private, 
 permalink: /1st-then/
 hero: true
 wide: true
+download_ios: "https://apps.apple.com/us/app/1-2-go-visual-schedules/id6836607486"
 ---
 
 <div class="feature-section">
@@ -70,7 +71,9 @@ wide: true
 </div>
 
 <div class="cta-section">
-  <h2>Coming soon to Google Play and the App Store</h2>
+  <h2>Get 1, 2, Go</h2>
+  <p><a href="https://apps.apple.com/us/app/1-2-go-visual-schedules/id6836607486" class="btn btn-primary">Download on the App Store</a></p>
+  <p>Coming soon to Google Play.</p>
   <p>Questions or ideas? We would love to hear from you at <a href="mailto:help@margostudios.com">help@margostudios.com</a>.</p>
   <p><a href="/1st-then/privacy/">Privacy Policy</a> &nbsp;|&nbsp; <a href="/1st-then/terms/">Terms of Service</a></p>
   <p style="font-size:0.9em;opacity:0.8;">1, 2, Go is a visual support tool for organizing routines. It is not a medical device and does not replace the guidance of a therapist, doctor, or teacher.</p>
