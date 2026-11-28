@@ -1,48 +1,102 @@
 ---
 layout: page
 title: "About"
-subtitle: "Thoughtful apps from a parent who has been there."
+subtitle: "Software engineer, mom of four, and on a mission to lighten the mental load."
 permalink: /about/
 hero: true
+wide: true
 ---
 
-Hi, I'm Sara, the person behind Margo Studios.
+<section class="about-intro">
+  <div class="about-hello">
+    <p class="about-eyebrow">Hi there 👋</p>
+    <h2>I'm Sara, the person behind Margo Studios.</h2>
+    <p>I'm a software engineer and a mom of four. I also have ADHD, and I've always struggled with executive functioning. I forget the little things, and the little things can turn into really big things when they involve other people, prescriptions, or getting back to professionals.</p>
+    <p>Now I'm my son's full time caregiver. He has Down syndrome, and he has more people in his life than an NFL team 🏈. I've needed more tools in my toolbox to support our life and keep the important things from falling through the cracks.</p>
+  </div>
+  <ul class="about-facts" aria-label="Quick facts about Sara">
+    <li><span aria-hidden="true">💻</span> Software engineer</li>
+    <li><span aria-hidden="true">👩‍👧‍👦</span> Mom of four</li>
+    <li><span aria-hidden="true">🧠</span> ADHD brain</li>
+    <li><span aria-hidden="true">💛</span> Full time caregiver</li>
+  </ul>
+</section>
 
-I'm a software engineer and a mom of four. I also have ADHD, and I've always struggled with executive functioning. I forget the little things, and the little things can turn into really big things when they involve other people, prescriptions, or getting back to professionals.
+<section class="about-mission">
+  <p>Margo Studios was born from the desire to use my skills as a software engineer to build solutions for myself and others, and to reduce the mental load of whatever is getting in the way. I keep asking two questions:</p>
+  <div class="about-questions">
+    <blockquote>What can be taken out of our heads and kept somewhere else for when we need it, without the anxiety and stress of missing something?</blockquote>
+    <blockquote>Where can the right tools help prevent the breakdowns, for us and for the people we love?</blockquote>
+  </div>
+  <p class="about-mission-line">I'm on a mission to create things that help my family and families like ours.</p>
+</section>
 
-Now I'm my son's full time caregiver. He has Down syndrome, and he has more people in his life than an NFL team. I've needed more tools in my toolbox to support our life and keep the important things from falling through the cracks.
+<section class="about-story about-story-famgo">
+  <div class="about-story-head">
+    <img src="/assets/images/famgo/icon.png" alt="" width="72" height="72">
+    <div>
+      <p class="about-eyebrow">How it started</p>
+      <h2>FamGo Travel</h2>
+    </div>
+  </div>
+  <p>FamGo Travel was created after countless trips where I'd forget to do something, pack something, or miss a deadline. Things like:</p>
+  <ul class="about-oops">
+    <li><span aria-hidden="true">🛂</span> Leaving passports at home</li>
+    <li><span aria-hidden="true">💊</span> Forgetting to refill a medication</li>
+    <li><span aria-hidden="true">🧦</span> No socks for a kiddo</li>
+    <li><span aria-hidden="true">📅</span> Missing a booking date</li>
+    <li><span aria-hidden="true">🎟️</span> Tickets not downloaded, and no internet</li>
+  </ul>
+  <p>I knew there had to be a better way: something that worked offline and told me what I needed to do before a trip, and when, without me having to remember. Something that made packing lists for me and kept all our travel documents in one place, where my husband and I could plan together outside a text thread.</p>
+  <p class="about-payoff">I don't think much about travel these days because the app does that for me. It's amazing.</p>
+  <a href="https://famgo.travel" class="btn btn-outline">Read more about FamGo Travel</a>
+</section>
 
-Margo Studios was born from the desire to use my skills as a software engineer to build solutions for myself and others, and to reduce the mental load of whatever is getting in the way. I keep asking two questions:
+<section class="about-story about-story-go">
+  <div class="about-story-head">
+    <img src="/assets/images/1st-then/icon.png" alt="" width="72" height="72">
+    <div>
+      <p class="about-eyebrow">How it started</p>
+      <h2>1, 2, Go: Visual Schedules</h2>
+    </div>
+  </div>
+  <div class="about-story-body">
+    <div>
+      <p>1, 2, Go came when I hit my breaking point with my son. He was having all sorts of meltdowns, and everything felt like a battle, even things we do every single day like brushing teeth and putting on shoes.</p>
+      <p>After many sessions and conversations with his occupational therapists, we found that my kiddo really benefits from visual schedules. Knowing what's happening next, in pictures, gives him a sense of control and independence. My voice, or anyone else's, didn't help the way a picture with words did.</p>
+      <p>But I couldn't make, print, and laminate a visual schedule at the playground when he was upset that it was time to leave, or at the grocery store when he didn't know how long we'd be there or why we were there in the first place.</p>
+      <p class="about-lightbulb"><span aria-hidden="true">💡</span> Then a lightbulb went off: I could build an app that let me make one on the spot. Would it have the same impact? We'd have to find out.</p>
+      <p>So I worked with his therapists to pick the essentials: seeing each task and the whole list get finished, a timer, and instant feedback. We tested it, and it went far better than we imagined. Something about getting real feedback when he finished a task gave him the motivation he needed for the next one.</p>
+      <p class="about-payoff">I knew I needed to share it. Accessibility shouldn't cost money, so 1, 2, Go will always be free, unlike many visual schedule apps.</p>
+      <a href="/1st-then/" class="btn btn-primary">Read more about 1, 2, Go: Visual Schedules</a>
+    </div>
+    <img class="about-phone" src="/assets/images/1st-then/02-child-view.png" alt="A child's routine in 1, 2, Go with big pictures to tap">
+  </div>
+</section>
 
-- What can be taken out of our heads and kept somewhere else for when we need it, without the anxiety and stress of missing something?
-- Where can the right tools help prevent the breakdowns, for us and for the people we love?
+<section class="about-values">
+  <h2>What I care about</h2>
+  <div class="about-values-grid">
+    <div class="about-value about-value-1">
+      <span class="about-value-icon" aria-hidden="true">🔒</span>
+      <h3>Privacy</h3>
+      <p>Your family's information stays on your device. No ads and no selling data.</p>
+    </div>
+    <div class="about-value about-value-2">
+      <span class="about-value-icon" aria-hidden="true">♿</span>
+      <h3>Accessibility</h3>
+      <p>Big touch targets, clear contrast, and calm screens, because the people using these apps come with all kinds of needs.</p>
+    </div>
+    <div class="about-value about-value-3">
+      <span class="about-value-icon" aria-hidden="true">✨</span>
+      <h3>Simple</h3>
+      <p>If it takes a manual to use, I haven't done my job.</p>
+    </div>
+  </div>
+</section>
 
-I'm on a mission to create things that help my family and families like ours.
-
-## How FamGo Travel started
-
-[FamGo Travel](/famgotravel/) was created after countless trips where I'd forget to do something, pack something, or miss a deadline. I've left passports at home, forgotten to refill a medication, not packed socks for a kiddo, missed the booking date for an experience, and not downloaded tickets, then had no internet to get them in the moment.
-
-I knew there had to be a better way: something that worked offline and told me what I needed to do before a trip, and when, without me having to remember. Something that made packing lists for me and kept all our travel documents in one place, where my husband and I could plan together outside a text thread. I don't think much about travel these days because the app does that for me. It's amazing.
-
-## How 1, 2, Go started
-
-[1, 2, Go](/1st-then/) came when I hit my breaking point with my son. He was having all sorts of meltdowns, and everything felt like a battle, even things we do every single day like brushing teeth and putting on shoes.
-
-After many sessions and conversations with his occupational therapists, we found that my kiddo really benefits from visual schedules. Knowing what's happening next, in pictures, gives him a sense of control and independence. My voice, or anyone else's, didn't help the way a picture with words did.
-
-But I couldn't make, print, and laminate a visual schedule at the playground when he was upset that it was time to leave, or at the grocery store when he didn't know how long we'd be there or why we were there in the first place. Then a lightbulb went off: I could build an app that let me make one on the spot. Would it have the same impact? We'd have to find out.
-
-So I worked with his therapists to pick the essentials: seeing each task and the whole list get finished, a timer, and instant feedback. We tested it, and it went far better than we imagined. Something about getting real feedback when he finished a task gave him the motivation he needed for the next one.
-
-I knew I needed to share it. Accessibility shouldn't cost money, so 1, 2, Go will always be free, unlike many visual schedule apps.
-
-[Read more about 1, 2, Go: Visual Schedules](/1st-then/)
-
-## What I care about
-
-- **Privacy.** Your family's information stays on your device. No ads and no selling data.
-- **Accessibility.** Big touch targets, clear contrast, and calm screens, because the people using these apps come with all kinds of needs.
-- **Simple.** If it takes a manual to use, I haven't done my job.
-
-I'd love to hear from you at [help@margostudios.com](mailto:help@margostudios.com).
+<div class="cta-section about-cta">
+  <h2>Say hi!</h2>
+  <p>I'd love to hear your story, your ideas, or what's falling through the cracks for your family.</p>
+  <a href="mailto:help@margostudios.com" class="btn btn-primary">Email help@margostudios.com</a>
+</div>
