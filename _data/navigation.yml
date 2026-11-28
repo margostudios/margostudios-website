@@ -3,6 +3,8 @@ main:
     url: /
   - title: "FamGo"
     url: /famgotravel/
+  - title: "1, 2, Go"
+    url: /1st-then/
   - title: "Pricing"
     url: /pricing/
   - title: "Resources"
