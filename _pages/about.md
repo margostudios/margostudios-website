@@ -10,7 +10,7 @@ Hi, I'm the person behind Margo Studios.
 
 I'm a software engineer and a mom of four. One of my kids has Down syndrome, so I'm also a parent and caregiver who spends a lot of time with therapists, teachers, schedules, and lists.
 
-Margo Studios started because I kept carrying everything in my head and wanted tools that actually helped. Every app I make has to pass the same test: does it make a real day feel a little lighter?
+I'm on a mission to create things that help my family and families like ours. Margo Studios started because I kept carrying everything in my head and wanted tools that actually helped. If something makes our days easier, I want it to make yours easier too. Every app I make has to pass the same test: does it make a real day feel a little lighter?
 
 ## What I build
 
