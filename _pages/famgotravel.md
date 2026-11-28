@@ -58,5 +58,5 @@ download_android: "https://play.google.com/store/apps/details?id=com.famgo.trip"
     <a href="https://apps.apple.com/us/app/famgo/id6758233680" class="btn btn-primary">Download on iOS</a>
     <a href="https://play.google.com/store/apps/details?id=com.famgo.trip" class="btn btn-primary">Download on Android</a>
   </div>
-  <a href="/pricing/" class="pricing-link">View pricing</a>
+  <a href="https://famgo.travel" class="pricing-link">Learn more about FamGo at famgo.travel</a>
 </div>
