@@ -37,6 +37,8 @@ So I worked with his therapists to pick the essentials: seeing each task and the
 
 I knew I needed to share it. Accessibility shouldn't cost money, so 1, 2, Go will always be free, unlike many visual schedule apps.
 
+[Read more about 1, 2, Go: Visual Schedules](/1st-then/)
+
 ## What I care about
 
 - **Privacy.** Your family's information stays on your device. No ads and no selling data.
