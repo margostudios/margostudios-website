@@ -1,0 +1,35 @@
+---
+layout: page
+title: "Open a routine"
+permalink: /add/
+sitemap: false
+---
+<meta name="robots" content="noindex">
+<div class="add-page">
+  <p class="add-lead">Someone shared a routine with you for <strong>1, 2, Go: Visual Schedules</strong>.</p>
+  <p><a id="open-app" class="btn btn-primary add-open" href="#">Open in 1, 2, Go</a></p>
+  <p id="add-missing" class="add-note" hidden>This link is missing its routine. Ask for it to be shared again.</p>
+  <p class="add-note">Don't have the app yet? It's free.</p>
+  <p class="add-stores">
+    <a class="btn btn-outline" href="https://apps.apple.com/us/app/1-2-go-visual-schedules/id6836607486">App Store</a>
+  </p>
+  <p class="add-note">Google Play is coming soon. After installing, come back and tap Open in 1, 2, Go.</p>
+  <p class="add-private">The routine is inside this link. It goes straight to your app and is never sent to us.</p>
+</div>
+<script>
+  // The routine sits after the #, which the browser never sends to any server. This page only hands it to the app.
+  (function () {
+    var params = new URLSearchParams(location.hash.slice(1));
+    var r = params.get('r') || '';
+    var app = params.get('a') === 'visualschedule-test' ? 'visualschedule-test' : 'visualschedule';
+    var button = document.getElementById('open-app');
+    if (!/^[A-Za-z0-9_-]+$/.test(r)) {
+      button.hidden = true;
+      document.getElementById('add-missing').hidden = false;
+      return;
+    }
+    var target = app + '://add?r=' + r;
+    button.href = target;
+    window.location.href = target;
+  })();
+</script>
