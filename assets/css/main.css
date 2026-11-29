@@ -992,3 +992,11 @@ a:hover {
   .home-hello { padding: 28px 20px; margin-top: 48px; }
   .home-hello h2 { font-size: 1.35rem; }
 }
+
+/* Open a shared routine (/add/) */
+.add-page { max-width: 560px; margin: 24px auto 64px; text-align: center; }
+.add-lead { font-size: 1.15rem; line-height: 1.6; margin-bottom: 20px; }
+.add-open { font-size: 1.1rem; padding: 14px 28px; }
+.add-note { color: var(--color-text-muted); margin-top: 18px; }
+.add-stores { margin-top: 10px; }
+.add-private { margin-top: 32px; font-size: 0.9rem; color: var(--color-text-muted); }
