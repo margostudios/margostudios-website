@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.visualschedule.kids",
+      "sha256_cert_fingerprints": [
+        "6B:6B:C6:7D:08:AD:19:CC:CE:C0:A3:7E:8A:93:9C:83:FB:67:0B:7D:7E:0A:48:E3:DA:F9:4B:03:C7:BA:45:DC",
+        "FC:39:EC:BC:4E:96:33:A9:A1:2D:2E:1A:37:67:0D:C5:83:E7:F9:95:26:34:36:B8:04:01:D6:A1:B8:90:5A:CD"
+      ]
+    }
+  }
+]
