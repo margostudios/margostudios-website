@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["APPLE_TEAM_ID_GOES_HERE.app.visualschedule.kids"],
+        "components": [
+          { "/": "/add", "comment": "A shared routine opens in 1, 2, Go" },
+          { "/": "/add/*", "comment": "Same, with the trailing slash" }
+        ]
+      }
+    ]
+  }
+}

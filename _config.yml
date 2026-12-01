@@ -26,3 +26,5 @@ defaults:
 # Reading Files
 include:
   - _pages
+  # Links that open the 1, 2, Go app from a tap: Jekyll skips dot folders unless listed.
+  - .well-known
