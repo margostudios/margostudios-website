@@ -70,6 +70,11 @@ download_ios: "https://apps.apple.com/us/app/1-2-go-visual-schedules/id683660748
   </div>
 </div>
 
+<div class="feature-section">
+  <h2>Guides</h2>
+  <p><a href="/12go/guides/">How to start and use visual schedules</a></p>
+</div>
+
 <div class="cta-section">
   <h2>Get 1, 2, Go</h2>
   <p><a href="https://apps.apple.com/us/app/1-2-go-visual-schedules/id6836607486" class="btn btn-primary">Download on the App Store</a></p>
