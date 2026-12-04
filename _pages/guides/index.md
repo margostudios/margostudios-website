@@ -13,4 +13,4 @@ What a visual schedule is, who it helps, the main types, how to make your first 
 
 The questions our family asks when our child is distressed, and how showing a visual schedule helps us find out what they are telling us.
 
-[About 1, 2, Go](/1st-then/)
+[About 1, 2, Go](/12go/about/)

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "1, 2, Go Privacy Policy"
-permalink: /1st-then/privacy/
+permalink: /12go/privacy/
 ---
 # 1, 2, Go Privacy Policy
 

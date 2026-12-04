@@ -68,7 +68,7 @@ wide: true
       <p class="about-lightbulb">Then a lightbulb went off: I could build an app that let me make one on the spot. Would it have the same impact? We'd have to find out.</p>
       <p>So I worked with his therapists to pick the essentials: seeing each task and the whole list get finished, a timer, and instant feedback. We tested it, and it went far better than we imagined. Something about getting real feedback when he finished a task gave him the motivation he needed for the next one.</p>
       <p class="about-payoff">I knew I needed to share it. Accessibility shouldn't cost money, so 1, 2, Go will always be free, unlike many visual schedule apps.</p>
-      <a href="/1st-then/" class="btn btn-primary">Read more about 1, 2, Go: Visual Schedules</a>
+      <a href="/12go/about/" class="btn btn-primary">Read more about 1, 2, Go: Visual Schedules</a>
     </div>
     <img class="about-phone" src="/assets/images/1st-then/02-child-view.png" alt="A child's routine in 1, 2, Go with big pictures to tap">
   </div>

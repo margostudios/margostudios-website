@@ -2,7 +2,7 @@
 layout: page
 title: "1, 2, Go: Visual Schedules"
 subtitle: "Visual routines that help kids see what comes next. Simple, private, and works offline."
-permalink: /1st-then/
+permalink: /12go/about/
 hero: true
 wide: true
 download_ios: "https://apps.apple.com/us/app/1-2-go-visual-schedules/id6836607486"
@@ -81,6 +81,6 @@ download_android: "https://play.google.com/store/apps/details?id=app.visualsched
   <p style="display:flex;justify-content:center;flex-wrap:wrap;gap:12px;"><a href="https://apps.apple.com/us/app/1-2-go-visual-schedules/id6836607486" class="btn btn-primary">Download on the App Store</a> <a href="https://play.google.com/store/apps/details?id=app.visualschedule.kids" class="btn btn-primary">Get it on Google Play</a></p>
   <p><strong>Have a routine others would love?</strong> Share it with us at <a href="mailto:help@margostudios.com?subject=A%20routine%20for%20the%20library">help@margostudios.com</a> and we may add it to the free library for every family to use.</p>
   <p>Questions or ideas? We would love to hear from you at <a href="mailto:help@margostudios.com">help@margostudios.com</a>.</p>
-  <p><a href="/1st-then/privacy/">Privacy Policy</a> &nbsp;|&nbsp; <a href="/1st-then/terms/">Terms of Service</a></p>
+  <p><a href="/12go/privacy/">Privacy Policy</a> &nbsp;|&nbsp; <a href="/12go/terms/">Terms of Service</a></p>
   <p style="font-size:0.9em;opacity:0.8;">1, 2, Go is a visual support tool for organizing routines. It is not a medical device and does not replace the guidance of a therapist, doctor, or teacher.</p>
 </div>
