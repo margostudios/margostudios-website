@@ -6,7 +6,7 @@ permalink: /1st-then/privacy/
 # 1, 2, Go Privacy Policy
 
 **Effective Date:** November 17, 2026
-**Last Updated:** November 17, 2026
+**Last Updated:** December 4, 2026
 
 1, 2, Go is a visual routine app made by Margo Studios. Parents build routines with pictures, and children tap the pictures to check off steps. This policy explains what the app does with information.
 
