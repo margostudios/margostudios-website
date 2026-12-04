@@ -6,6 +6,7 @@ permalink: /1st-then/
 hero: true
 wide: true
 download_ios: "https://apps.apple.com/us/app/1-2-go-visual-schedules/id6836607486"
+download_android: "https://play.google.com/store/apps/details?id=app.visualschedule.kids"
 ---
 
 <div class="feature-section">
@@ -77,8 +78,7 @@ download_ios: "https://apps.apple.com/us/app/1-2-go-visual-schedules/id683660748
 
 <div class="cta-section">
   <h2>Get 1, 2, Go</h2>
-  <p><a href="https://apps.apple.com/us/app/1-2-go-visual-schedules/id6836607486" class="btn btn-primary">Download on the App Store</a></p>
-  <p>Coming soon to Google Play.</p>
+  <p style="display:flex;justify-content:center;flex-wrap:wrap;gap:12px;"><a href="https://apps.apple.com/us/app/1-2-go-visual-schedules/id6836607486" class="btn btn-primary">Download on the App Store</a> <a href="https://play.google.com/store/apps/details?id=app.visualschedule.kids" class="btn btn-primary">Get it on Google Play</a></p>
   <p><strong>Have a routine others would love?</strong> Share it with us at <a href="mailto:help@margostudios.com?subject=A%20routine%20for%20the%20library">help@margostudios.com</a> and we may add it to the free library for every family to use.</p>
   <p>Questions or ideas? We would love to hear from you at <a href="mailto:help@margostudios.com">help@margostudios.com</a>.</p>
   <p><a href="/1st-then/privacy/">Privacy Policy</a> &nbsp;|&nbsp; <a href="/1st-then/terms/">Terms of Service</a></p>
