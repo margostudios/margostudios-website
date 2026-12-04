@@ -25,4 +25,8 @@ Practical picture routines for a child with Down syndrome: dressing, handwashing
 
 For teachers and therapists: what to schedule, individual and whole-class setups, transitions, printable cards, home carryover, timing data and privacy.
 
+## [What We Might Be Missing During a Meltdown: Questions We Ask, With a Visual Schedule in Hand](/12go/guides/what-we-might-be-missing-during-a-meltdown/)
+
+The questions our family asks when our child is distressed, and how showing a visual schedule helps us find out what they are telling us.
+
 [About 1, 2, Go](/1st-then/)

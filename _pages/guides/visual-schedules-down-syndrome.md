@@ -123,6 +123,7 @@ Yes. Print the cards, or share the routine to their phone by link or QR code.
 - [A Visual Morning Routine for Kids With ADHD: Complete Guide](/12go/guides/morning-routine-visual-schedule-adhd/)
 - [Visual Schedules and First-Then Boards for Autistic Children](/12go/guides/visual-schedules-autism-first-then/)
 - [Visual Schedules for Classrooms and Therapy Sessions](/12go/guides/visual-schedules-classroom-therapy/)
+- [What We Might Be Missing During a Meltdown: Questions We Ask, With a Visual Schedule in Hand](/12go/guides/what-we-might-be-missing-during-a-meltdown/)
 
 *This guide is general information, not medical or therapy advice. A doctor, therapist or teacher who knows your child can help you adapt it.*
 

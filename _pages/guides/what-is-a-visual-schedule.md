@@ -158,6 +158,7 @@ No. Photos from your phone, drawings or printed cards all work.
 - [Visual Schedules and First-Then Boards for Autistic Children](/12go/guides/visual-schedules-autism-first-then/)
 - [Using Visual Schedules With a Child Who Has Down Syndrome](/12go/guides/visual-schedules-down-syndrome/)
 - [Visual Schedules for Classrooms and Therapy Sessions](/12go/guides/visual-schedules-classroom-therapy/)
+- [What We Might Be Missing During a Meltdown: Questions We Ask, With a Visual Schedule in Hand](/12go/guides/what-we-might-be-missing-during-a-meltdown/)
 
 *This guide is general information, not medical or therapy advice. A doctor, therapist or teacher who knows your child can help you adapt it.*
 

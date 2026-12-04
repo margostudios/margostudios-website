@@ -120,6 +120,7 @@ No. There are no accounts, and what you enter stays on the device unless you sen
 - [A Visual Morning Routine for Kids With ADHD: Complete Guide](/12go/guides/morning-routine-visual-schedule-adhd/)
 - [Visual Schedules and First-Then Boards for Autistic Children](/12go/guides/visual-schedules-autism-first-then/)
 - [Using Visual Schedules With a Child Who Has Down Syndrome](/12go/guides/visual-schedules-down-syndrome/)
+- [What We Might Be Missing During a Meltdown: Questions We Ask, With a Visual Schedule in Hand](/12go/guides/what-we-might-be-missing-during-a-meltdown/)
 
 *This guide is general information, not medical or therapy advice. A doctor, therapist or teacher who knows your child can help you adapt it.*
 

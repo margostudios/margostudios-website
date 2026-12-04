@@ -134,6 +134,7 @@ Show the change on the schedule as early as you can, say it simply, and show wha
 - [A Visual Morning Routine for Kids With ADHD: Complete Guide](/12go/guides/morning-routine-visual-schedule-adhd/)
 - [Using Visual Schedules With a Child Who Has Down Syndrome](/12go/guides/visual-schedules-down-syndrome/)
 - [Visual Schedules for Classrooms and Therapy Sessions](/12go/guides/visual-schedules-classroom-therapy/)
+- [What We Might Be Missing During a Meltdown: Questions We Ask, With a Visual Schedule in Hand](/12go/guides/what-we-might-be-missing-during-a-meltdown/)
 
 *This guide is general information, not medical or therapy advice. A doctor, therapist or teacher who knows your child can help you adapt it.*
 
