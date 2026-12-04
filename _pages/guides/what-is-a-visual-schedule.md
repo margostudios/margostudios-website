@@ -9,12 +9,19 @@ A visual schedule shows what happens, and in what order, using pictures, words o
 
 A spoken instruction is gone as soon as it is said. A picture stays put, so it can be checked again and again without anyone repeating it.
 
+## When to use one
+
+You can use a visual schedule anytime:
+
+- **A daily routine is breaking down**, such as mornings, bedtime or getting out the door
+- **Something new is coming** that you want to get ahead of, such as a trip, an outing to an unfamiliar place, an appointment or a change in plans
+
 ## Who uses visual schedules
 
 - Toddlers and preschoolers, before they can read
 - Autistic children and adults. [AFIRM, a project at the University of North Carolina](https://afirm.fpg.unc.edu/afirm-modules/), includes Visual Supports among its modules on evidence-based practices for autism, based on the 2020 report from the National Clearinghouse on Autism Evidence and Practice.
 - Children and adults with ADHD, for sequencing and getting started
-- Children with Down syndrome, developmental delays, traumatic brain injury, cerebral palsy and other disabilities
+- Children and adults with Down syndrome, developmental delays, traumatic brain injury, cerebral palsy and other disabilities
 - Anyone learning a new routine, or getting back into one after a holiday or an illness
 
 ## Types of visual schedules
@@ -93,6 +100,13 @@ Many families use both: an app for setting up and going out, and printed cards o
 - Add steps. A picture is suggested as you type, and you can use your own photo.
 - In **Menu, Settings**, choose cards, a list or first then, and what a finished step does: disappear, be covered with a check, or stay visible.
 - To print, open a routine's menu, then **Share or print**, then **Print PDF cards**.
+
+### In order, or any order?
+
+The look you choose also changes how steps get checked off.
+
+- **First then** goes in order. It shows only two steps, now and next, and "Then" cannot be tapped until "First" is done or skipped. It helps when order matters, or when a full list is too much.
+- **Cards or a list** show all the steps, and they can be checked off in any order. They help when your child likes to choose, or the order does not matter. A reward still stays locked until the steps before it are done.
 
 ## A first week plan
 
