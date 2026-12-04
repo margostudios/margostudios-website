@@ -6,7 +6,7 @@ permalink: /1st-then/privacy/
 # 1, 2, Go Privacy Policy
 
 **Effective Date:** November 17, 2026
-**Last Updated:** November 17, 2026
+**Last Updated:** December 4, 2026
 
 1, 2, Go is a visual routine app made by Margo Studios. Parents build routines with pictures, and children tap the pictures to check off steps. This policy explains what the app does with information.
 
@@ -52,7 +52,7 @@ You can say no to the camera permission and still use the whole app with the bui
 
 ## 4. Children's Privacy
 
-1, 2, Go is designed for families, including children with disabilities. Because the app collects no information from anyone, it collects no information from children. Children's mode has no text boxes, no links to outside websites, no ads, and no purchases.
+1, 2, Go is designed for families, including children with disabilities. Because the app collects no information from anyone, it collects no information from children. Children's mode has no ads and no purchases. The only thing that can be typed there is a number of minutes, when guessing how long a routine will take with Beat the clock. A grown-up can add a web link to a step or reward, and opening it from a routine (with the step's Open button, or by tapping the reward) hands it to the browser or another app on the device.
 
 ---
 
