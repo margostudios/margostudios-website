@@ -8,8 +8,8 @@ Each Margo Studios app has its own privacy policy and terms.
 
 ## 1, 2, Go: Visual Schedules
 
-- [Privacy Policy](/1st-then/privacy/)
-- [Terms of Service](/1st-then/terms/)
+- [Privacy Policy](/12go/privacy/)
+- [Terms of Service](/12go/terms/)
 
 ## FamGo Travel
 

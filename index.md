@@ -24,7 +24,7 @@ permalink: /
     <div class="home-app-actions">
       <a href="https://apps.apple.com/us/app/1-2-go-visual-schedules/id6836607486" class="btn btn-primary">App Store</a>
       <a href="https://play.google.com/store/apps/details?id=app.visualschedule.kids" class="btn btn-primary">Google Play</a>
-      <a href="/1st-then/" class="btn btn-outline">Learn more</a>
+      <a href="/12go/about/" class="btn btn-outline">Learn more</a>
     </div>
   </article>
 

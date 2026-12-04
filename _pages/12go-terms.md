@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "1, 2, Go Terms of Service"
-permalink: /1st-then/terms/
+permalink: /12go/terms/
 ---
 # 1, 2, Go Terms of Service
 
@@ -16,7 +16,7 @@ These Terms of Service ("Terms") are an agreement between you and Margo Studios 
 
 1, 2, Go is a visual routine app. Parents, caregivers, therapists, and teachers build routines made of pictures, and children tap the pictures to check off steps. The App also offers optional timers and lets you add your own photos.
 
-The App works on your device and does not connect to the internet. See our [Privacy Policy](/1st-then/privacy/) for details.
+The App works on your device and does not connect to the internet. See our [Privacy Policy](/12go/privacy/) for details.
 
 ---
 
