@@ -1000,3 +1000,7 @@ a:hover {
 .add-note { color: var(--color-text-muted); margin-top: 18px; }
 .add-stores { margin-top: 10px; }
 .add-private { margin-top: 32px; font-size: 0.9rem; color: var(--color-text-muted); }
+
+/* Tables in the guides: readable on a phone. */
+.prose table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; }
+.prose th, .prose td { text-align: left; vertical-align: top; padding: 8px 10px; border: 1px solid #ddd; }
