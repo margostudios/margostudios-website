@@ -11,16 +11,19 @@ sitemap: false
   <p class="add-stores">
     <a id="store-ios" class="btn btn-primary add-open" href="https://apps.apple.com/us/app/1-2-go-visual-schedules/id6836607486">App Store</a>
     <a id="store-android" class="btn btn-primary add-open" href="https://play.google.com/store/apps/details?id=app.visualschedule.kids">Google Play</a>
+    <a id="store-amazon" class="btn btn-primary add-open" href="https://www.amazon.com/gp/mas/dl/android?p=app.visualschedule.kids">Amazon Appstore</a>
   </p>
   <p class="add-note"><a href="/12go/about/">What is 1, 2, Go?</a></p>
 </div>
 <script>
-  // Sends a phone or tablet straight to its own store. Anything else stays here with both buttons.
+  // Sends a phone or tablet straight to its own store. Anything else stays here with all the buttons.
   (function () {
     var ua = navigator.userAgent;
     // Newer iPads say they are a Mac, but a Mac has no touch screen.
     var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
-    var id = /Android/.test(ua) ? 'store-android' : ios ? 'store-ios' : null;
+    // Fire tablets go to Amazon. Check first: most also say Android, and Silk's desktop view does not.
+    var fire = /\bSilk\/|\bKF[A-Z]{2,}\b/.test(ua);
+    var id = fire ? 'store-amazon' : /Android/.test(ua) ? 'store-android' : ios ? 'store-ios' : null;
     // replace, so Back from the store does not bounce straight to it again.
     if (id) window.location.replace(document.getElementById(id).href);
   })();

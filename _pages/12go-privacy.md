@@ -6,7 +6,7 @@ permalink: /12go/privacy/
 # 1, 2, Go Privacy Policy
 
 **Effective Date:** November 17, 2026
-**Last Updated:** December 4, 2026
+**Last Updated:** December 7, 2026
 
 1, 2, Go is a visual routine app made by Margo Studios. Parents build routines with pictures, and children tap the pictures to check off steps. This policy explains what the app does with information.
 
@@ -22,6 +22,8 @@ permalink: /12go/privacy/
 - The app does not ask for your name, email address, phone number, location, or any other personal details.
 - The app does not contain analytics, advertising, crash reporting, or tracking tools.
 - The app does not connect to the internet. The Android version does not even request the internet permission.
+
+**If you installed the app from the Amazon Appstore:** Amazon adds its own software to apps from its store. It contacts the Amazon Appstore on your device when the app starts, and Amazon collects some information of its own under Amazon's privacy notice. This is an exception to what this policy says about tracking, internet connections, and third-party software. We do not control Amazon's software.
 
 ---
 

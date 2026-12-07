@@ -85,7 +85,7 @@ We say so honestly, show what comes after, and often add a small motivator or re
 
 ## About 1, 2, Go
 
-[1, 2, Go: Visual Schedules](/12go/about/) is a free picture routine app for iPhone, iPad and Android ([App Store](https://apps.apple.com/us/app/1-2-go-visual-schedules/id6836607486), [Google Play](https://play.google.com/store/apps/details?id=app.visualschedule.kids)). There is no account and no ads, and it works offline. It was built by a parent of a child with Down syndrome, with occupational and speech therapists.
+[1, 2, Go: Visual Schedules](/12go/about/) is a free picture routine app for iPhone, iPad, Android and Fire tablets ([App Store](https://apps.apple.com/us/app/1-2-go-visual-schedules/id6836607486), [Google Play](https://play.google.com/store/apps/details?id=app.visualschedule.kids), [Amazon Appstore](https://www.amazon.com/gp/mas/dl/android?p=app.visualschedule.kids)). There is no account and no ads, and it works offline. It was built by a parent of a child with Down syndrome, with occupational and speech therapists.
 
 ## More guides
 
