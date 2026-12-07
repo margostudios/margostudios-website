@@ -998,7 +998,7 @@ a:hover {
 .add-lead { font-size: 1.15rem; line-height: 1.6; margin-bottom: 20px; }
 .add-open { font-size: 1.1rem; padding: 14px 28px; }
 .add-note { color: var(--color-text-muted); margin-top: 18px; }
-.add-stores { margin-top: 10px; }
+.add-stores { margin-top: 10px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
 .add-private { margin-top: 32px; font-size: 0.9rem; color: var(--color-text-muted); }
 
 /* Tables in the guides: readable on a phone. */

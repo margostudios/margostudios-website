@@ -7,10 +7,11 @@ layout: default
   <div class="container">
     <h1>{{ page.title }}</h1>
     {% if page.subtitle %}<p class="hero-subtitle">{{ page.subtitle }}</p>{% endif %}
-    {% if page.download_ios or page.download_android %}
+    {% if page.download_ios or page.download_android or page.download_amazon %}
     <div class="hero-cta">
       {% if page.download_ios %}<a href="{{ page.download_ios }}" class="btn btn-hero">Download on iOS</a>{% endif %}
       {% if page.download_android %}<a href="{{ page.download_android }}" class="btn btn-hero">Download on Android</a>{% endif %}
+      {% if page.download_amazon %}<a href="{{ page.download_amazon }}" class="btn btn-hero">Download on Amazon</a>{% endif %}
     </div>
     {% endif %}
   </div>
