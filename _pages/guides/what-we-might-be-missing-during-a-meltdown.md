@@ -90,6 +90,10 @@ We say so honestly, show what comes after, and often add a small motivator or re
 ## More guides
 
 - [What Is a Visual Schedule? A Complete Guide to Getting Started](/12go/guides/what-is-a-visual-schedule/)
+- [A Visual Morning Routine for Kids With ADHD: Complete Guide](/12go/guides/morning-routine-visual-schedule-adhd/)
+- [Visual Schedules and First-Then Boards for Autistic Children](/12go/guides/visual-schedules-autism-first-then/)
+- [Using Visual Schedules With a Child Who Has Down Syndrome](/12go/guides/visual-schedules-down-syndrome/)
+- [Visual Schedules for Classrooms and Therapy Sessions](/12go/guides/visual-schedules-classroom-therapy/)
 
 *This is our family's experience, not medical or behavioral advice. If meltdowns are frequent or anyone is getting hurt, talk with your child's doctor or therapist.*
 
