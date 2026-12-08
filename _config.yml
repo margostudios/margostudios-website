@@ -28,3 +28,13 @@ include:
   - _pages
   # Links that open the 1, 2, Go app from a tap: Jekyll skips dot folders unless listed.
   - .well-known
+
+# Old FamGo Travel store-listing drafts: kept in the repository, not published, so not in the sitemap.
+exclude:
+  - app-store-description.md
+  - app-store-description-simple.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - CNAME
